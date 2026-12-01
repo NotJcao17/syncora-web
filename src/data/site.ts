@@ -24,7 +24,7 @@ export const DOWNLOADS = {
   },
 } as const;
 
-export const FALLBACK_VERSION = '1.4.0';
+export const FALLBACK_VERSION = '1.4.1';
 
 /** Responsable de los datos (aviso de privacidad) y medio de contacto. */
 export const OWNER = 'Juan Carlos Orozco';
